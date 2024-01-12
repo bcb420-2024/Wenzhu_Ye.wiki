@@ -1,7 +1,0 @@
-Welcome to the Wenzhu_Ye wiki!
-## About Me
-* Hi everyone, my name is Wenzhu
-* Bioinformatics Specialist + Computer Science
-* You can reach me at [w.ye@mail.utoronto.ca](mailto:w.ye@mail.utoronto.ca)
-## Journal
-1. Entry 1: [Account set up](https://github.com/bcb420-2024/Wenzhu_Ye/wiki/Account-Set-Up)
