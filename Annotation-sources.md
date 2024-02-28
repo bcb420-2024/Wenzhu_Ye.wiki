@@ -1,13 +1,13 @@
 ## Date and Time
 * Feb.27.2024
 * Estimated duration: 2 Hours
-* Actual duration: 
+* Actual duration: 1 Hour
 ## Objective
 Find an annotation data set and retrieve relevant information
 ## Data Set
 The data set I choose is [Genotype-Tissue Expression (GTEx) Portal](https://www.gtexportal.org/home/)
 ## Questions
-**1. What sort of data is it? What sort of information does it offer us?**
+**### What sort of data is it? What sort of information does it offer us?**
 
 The GTEx project collects and provides two main types of human data:
 
