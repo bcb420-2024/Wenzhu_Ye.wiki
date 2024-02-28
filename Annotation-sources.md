@@ -7,12 +7,12 @@ Find an annotation data set and retrieve relevant information
 ## Data Set
 The data set I choose is [Genotype-Tissue Expression (GTEx) Portal](https://www.gtexportal.org/home/)
 ## Questions
-1. What sort of data is it? What sort of information does it offer us?
+**1. What sort of data is it? What sort of information does it offer us?**
 The GTEx project collects and provides two main types of data:
 
 * Genomic Data:
-** Genotype Data: Information about the genetic variants (such as single nucleotide polymorphisms or SNPs) present in the DNA of individuals participating in the study.
-** DNA Sequencing Data: The project involves sequencing the genomes of individuals to identify genetic variations.
+> Genotype Data: Information about the genetic variants (such as single nucleotide polymorphisms or SNPs) present in the DNA of individuals participating in the study.
+> DNA Sequencing Data: The project involves sequencing the genomes of individuals to identify genetic variations.
 * Transcriptomic Data:
 ** Gene Expression Data: Information about how genes are expressed in different tissues. This data includes the levels of messenger RNA (mRNA) produced by genes, providing insights into the activity of genes in specific tissues.
 ** RNA Sequencing Data: The project utilizes RNA sequencing to quantify and analyze gene expression across various tissues.
