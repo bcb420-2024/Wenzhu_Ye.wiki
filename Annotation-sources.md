@@ -4,3 +4,5 @@
 * Actual duration: 
 ## Objective
 Find an annotation data set and retrieve relevant information
+## Data set choosen
+[GTEx](https://www.gtexportal.org/home/)
