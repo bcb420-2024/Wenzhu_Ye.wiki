@@ -5,4 +5,4 @@
 ## Objective
 Find an annotation data set and retrieve relevant information
 ## Data set choosen
-[GTEx](https://www.gtexportal.org/home/)
+The data set I choose is [Genotype-Tissue Expression (GTEx) Portal](https://www.gtexportal.org/home/)
