@@ -7,7 +7,7 @@ Find an annotation data set and retrieve relevant information
 ## Data Set
 The data set I choose is [Genotype-Tissue Expression (GTEx) Portal](https://www.gtexportal.org/home/)
 ## Questions
-**### What sort of data is it? What sort of information does it offer us?**
+### **What sort of data is it? What sort of information does it offer us?**
 
 The GTEx project collects and provides two main types of human data:
 
