@@ -18,23 +18,23 @@ The GTEx project collects and provides two main types of human data:
   * Gene Expression Data: Information about how genes are expressed in different tissues by the level of messenger RNA (mRNA) produced by genes.
   * RNA Sequencing Data: The project utilizes RNA sequencing to quantify and analyze gene expression across various tissues.
 
-1. When and where was it published? Was it published?
+### **When and where was it published? Was it published?**
 
 It was published in September 2010 as a two-year pilot project, launched by the National Institutes of Health (NIH).
 
-1. Is this annotation set updated regularly or is it a static source?
+### **Is this annotation set updated regularly or is it a static source?**
 
 Yes, this annotation set is updated regularly with the latest release of V8 in 2020, every time with more samples and data.
 
-1. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+### **Where can I find this data? (link to the download web address or ftp site or publication where it can be found)**
 
 The data could be found through its website [GTEx portal](https://www.gtexportal.org/home/). The data is also available for [download](https://www.gtexportal.org/home/downloads/adult-gtex/overview) and access through [API](https://gtexportal.org/api/v2/redoc#tag/GTEx-Portal-API-Info).
 
-1. How is the data formatted and released? Does it exist in some sort of standard file format?
+### **How is the data formatted and released? Does it exist in some sort of standard file format?**
 
 The data is typically provided and released in the following formats: Variant Call Format (VCF), Binary Alignment Map (BAM), Sequence Alignment Map (SAM), Tab-Delimited Text Files, and Metadata Files.
 
-1. What identifiers are associated with these annotations?
+### **What identifiers are associated with these annotations?**
 
 The identifiers associated with these annotations include Ensembl IDs, gene symbols, dbSNP IDs, Sample IDs, Tissue Codes or Names, and Ensembl transcript IDs.
 
