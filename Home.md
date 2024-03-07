@@ -8,3 +8,4 @@ Welcome to the Wenzhu_Ye wiki!
 1. Entry 2: [Prep Quiz](https://github.com/bcb420-2024/Wenzhu_Ye/wiki/Prep-Quiz)
 1. Entry 3: [Assignment 1](https://github.com/bcb420-2024/Wenzhu_Ye/wiki/Assignment-1)
 1. Entry 4: [Annotation sources](https://github.com/bcb420-2024/Wenzhu_Ye/wiki/Annotation-sources)
+1. Entry 5: [G:Profiler](https://github.com/bcb420-2024/Wenzhu_Ye/wiki/G-Profiler)
