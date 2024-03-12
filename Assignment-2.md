@@ -24,7 +24,7 @@ The objective for this assignment is to rank the genes according to their differ
 * Use threshold of adjust p-value of 0.01 (discuss in part 1), and limit term size between 1 and 500. 
 * Get results for up and down-regulate genes for two cell lines
 * Also perform a query with the whole gene list regardless of cell line and differential expression
-# Answer discussion question
+* Answer discussion question
 
 ### Interpretation
 * Read the original paper, and interpret the paper's result in combination with my result.
