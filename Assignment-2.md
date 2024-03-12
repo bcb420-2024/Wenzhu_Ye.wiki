@@ -30,7 +30,10 @@ The objective for this assignment is to rank the genes according to their differ
 * Read the original paper, and interpret the paper's result in combination with my result.
 * Perform a literature search in Pubmed using terms like breast cancer, MCF7, ... to see other people's results.
 
-### Result and Conclusion
+## Problem encountered 
+The biggest problem I encountered is to draw the volcano plot since the original code was not given during class. I had to search online to see other people's solutions. The difficulty is everyone uses different data types and has different methods, which is not suitable for my situation. The solution I found is instead of drawing a fancy plot, I chose to use a scatter plot and choose different color points for different expression groups.
+
+## Result and Conclusion
 My result for ORA matches the original paper's result in which we found a common pathway of cell adhesion, cardiovascular function, and endocrine-related epigenetic response. The result is also supported by other people's findings. Also, I successfully finished the differential gene expression analysis and drew a volcano plot and heatmap.
 
 
