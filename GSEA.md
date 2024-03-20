@@ -25,20 +25,32 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 **Mesenchymal sub type**
 
 Top gene set: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+
 ES: 0.86
+
 NES: 2.57
+
 FDR: 0.0
+
 pvalue: 0.0
+
 Gene in leading edge: 145
+
 Top gene: FBN1
 
 **Immunoreactive subtype**
 
 Top gene set: 	HALLMARK_INTERFERON_ALPHA_RESPONSE
+
 ES: -0.86
+
 NES: -2.88
+
 FDR: 0.0
+
 pvalue: 0.0
+
 Gene in leading edge: 79
+
 Top gene: PROCR
 
