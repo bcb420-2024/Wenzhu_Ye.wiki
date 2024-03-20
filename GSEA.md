@@ -16,7 +16,7 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 ### **Explain the reasons for using each of the above parameters.**
 * Set the maximum gene set and minimum gene set to 200 and 15 because we want to exclude any large pathways and any small pathways.
 * The number of permutations is set to 1000 by default.
-* The database is Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt is because it is constantly being maintained and updated.
+* The database is Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt because it is constantly being maintained and updated.
 
 
 
@@ -24,24 +24,21 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 
 **Mesenchymal sub type**
 
-Top gene set: Hallmark Epithelial Mesenchymal Transition
-
+Top gene set: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
 ES: 0.86
-
 NES: 2.57
-
 FDR: 0.0
-
 pvalue: 0.0
-
+Gene in leading edge: 145
 Top gene: FBN1
-
-
 
 **Immunoreactive subtype**
 
-1. **What is its pvalue, ES, NES and FDR associated with it.**
+Top gene set: 	HALLMARK_INTERFERON_ALPHA_RESPONSE
+ES: -0.86
+NES: -2.88
+FDR: 0.0
+pvalue: 0.0
+Gene in leading edge: 79
+Top gene: PROCR
 
-1. **How many genes in its leading edge?**
-
-1. **What is the top gene associated with this geneset.**
