@@ -11,3 +11,4 @@ Welcome to the Wenzhu_Ye wiki!
 1. Entry 5: [G:Profiler](https://github.com/bcb420-2024/Wenzhu_Ye/wiki/G-Profiler)
 1. Entry 6: [Assignment 2](https://github.com/bcb420-2024/Wenzhu_Ye/wiki/Assignment-2)
 1. Entry 7: [GSEA](https://github.com/bcb420-2024/Wenzhu_Ye/wiki/GSEA)
+1. Entry 8: [Assignment 3](https://github.com/bcb420-2024/Wenzhu_Ye/wiki/Assignment-3)
