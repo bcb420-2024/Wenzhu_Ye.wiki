@@ -36,6 +36,21 @@ The biggest problem I encountered is to draw the volcano plot since the original
 ## Result and Conclusion
 My result for ORA matches the original paper's result in which we found a common pathway of cell adhesion, cardiovascular function, and endocrine-related epigenetic response. The result is also supported by other people's findings. Also, I successfully finished the differential gene expression analysis and drew a volcano plot and heatmap.
 
+## Required Reading Notes
+**Motivation**
+* Gene set enrichment analysis is crucial for analyzing high-throughput gene expression data.
+* Evaluation of enrichment methods is currently basic and informal.
+* Evaluation typically relies on selected datasets and biological reasoning rather than gold standards.
+
+**Result**
+* Development of an extensible framework for reproducible benchmarking of enrichment methods.
+* Criteria include applicability, gene set prioritization, and detection of relevant processes.
+* Framework includes a curated compendium of 75 expression datasets covering 42 human diseases.
+* Compendium includes microarray and RNA-seq measurements with precompiled GO/KEGG relevance rankings.
+* Comprehensive assessment of 10 major enrichment methods reveals differences in runtime, applicability to RNA-seq data, fraction of enriched gene sets, and recovery of predefined relevance rankings.
+* Practical recommendations provided for applying methods to RNA-seq data, interpreting results based on gene set tests, and prioritizing gene sets with high phenotype relevance.
 
 ## Reference
-https://www.oncotarget.com/article/6922/text/#bib3
+Messier T. L., Gordon J. A. R., Boyd J. R., Tye C. E., Browne G., Stein J. L., Lian J. B., Stein G. S. Histone H3 lysine 4 acetylation and methylation dynamics define breast cancer subtypes. Oncotarget. 2016; 7: 5094-5109. Retrieved from https://www.oncotarget.com/article/6922/text/
+
+Geistlinger, L., Csaba, G., Santarelli, M., Ramos, M., Schiffer, L., Turaga, N., Law, C., Davis, S., Carey, V., Morgan, M., Zimmer, R., & Waldron, L. (2021). Toward a gold standard for benchmarking gene set enrichment analysis. Briefings in bioinformatics, 22(1), 545–556. https://doi.org/10.1093/bib/bbz158
