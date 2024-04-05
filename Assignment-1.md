@@ -157,4 +157,4 @@ In the end, after cleaning the raw data, I eliminate a total of 6297 genes. The 
 I successfully select my dataset, clean the raw data, map Ensembl ID to the corresponding HUGO gene symbol, normalized data, and valid my data's quality with different plots, thus, I am confident in my raw data preparation process and ready to carry out next step analysis on gene differential expression.
 
 ## Reference
-https://www.oncotarget.com/article/6922/text/#bib3
+Messier T. L., Gordon J. A. R., Boyd J. R., Tye C. E., Browne G., Stein J. L., Lian J. B., Stein G. S. Histone H3 lysine 4 acetylation and methylation dynamics define breast cancer subtypes. Oncotarget. 2016; 7: 5094-5109. Retrieved from https://www.oncotarget.com/article/6922/text/
